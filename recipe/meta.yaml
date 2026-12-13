@@ -3,7 +3,7 @@
 
 package:
   name: r-amap
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 983bb7ec8f32d605013519c605499a9238215cd1376d3bcd7589998765f8c570
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
